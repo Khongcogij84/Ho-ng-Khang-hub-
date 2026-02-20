@@ -1,0 +1,5 @@
+getgenv().ScriptTitle = "Hoàng Khang Hub" 
+getgenv().ScriptSubTitle = "Hoàng Khang " getgenv().ScriptImage = "https://i.ibb.co/Pzr2Db2F/file-0000000065e87207bf8ba63a5681bdba.png" 
+getgenv().ScriptAuthorName = "Hoàng Khang " 
+getgenv().ScriptAuthorSubTitle = "https://discord.gg/rkAUGHUwr" 
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hoannhatz/Script/refs/heads/main/EZScript.lua"))()
